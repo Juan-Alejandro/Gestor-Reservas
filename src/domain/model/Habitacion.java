@@ -3,6 +3,7 @@ package domain.model;
 import domain.enums.EstadoHabitacion;
 import domain.enums.TipoHabitacion;
 
+/*Se realiza abstracta la clase habitacion para que no pueda "existir" sin tener una hija que espeficique las cosas dentro de ella */
 public abstract class Habitacion
 {
     private final int numeroHabitacion;
